@@ -155,7 +155,7 @@ databases/
         └── dbNSFP4.5a_grch38.gz
 ```
 
-### Directory structure for resources on the CeMM cluster
+### Directory structure for miscellaneous resources on the CeMM cluster
 
 Stored in `/research/lab_ccri_bicu/public/resources/`.
 
