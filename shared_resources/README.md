@@ -41,7 +41,7 @@ Structure and recommendations for shared resources. Primarily focused on shared 
     - Note: It is ok to add certain software to the image, for example, R with Java, etc.
 - **Include the tool version** (if single-tool image) and/or image version (preferably `git` commit hash at the time of build) in the **name of the image**
     - For example, `ucsc-bedclip-377--h0b8a92a_2.sif`
-- **Do not duplicate** images if they are **already exist** in the shared resources
+- **Do not duplicate** images if they **already exist** in the shared resources
 - **Don't build** an image from scratch if it already exists as a **prebuilt image** - see [Publicly available images](#publicly-available-images) section
 - If you must build a **custom image**, use `ubuntu:22.04` as the base image and always include the `.def.` (or `Dockerfile`) with the image
     - `apptainer` is preferred due to the compatibility with the CeMM cluster environment
@@ -76,8 +76,8 @@ nf-core download <pipeline_name> -r <version> -o <pipeline_name>/<version>
 ```
 
 - When downloaded using `nf-core download`, the pipeline code is **automatically downloaded** into a subdirectory named after the version, with underscores replaced by hyphens (for example, `nf-core-sarek/3.3.2/3_3_2`)
-- Pipeline-specific configs are automatically downloaded into a subdirectory of the pipeline version called `configs` (for example, `pipelines/nf-core-sarek/3.3.2/configs`)
-- Pipeline-specific singularity images are automatically downloaded into a subdirectory of the pipeline version called `singularity-images` (for example, `pipelines/nf-core-sarek/3.3.2/singularity-images`). Image files should be stored in the **/research/lab_ccri_bicu/public/images directory**, with symlinks to the images in the `singularity-images` directory, or an equivalent directory named `podman-tars` if the images have been converted to podman (for example, `pipelines/nf-core-sarek/3.12.0/podman-tars` or `pipelines/nf-core-sarek/3.3.2/singularity-images`)
+- Pipeline-specific configs are automatically downloaded into a subdirectory of the pipeline version called `configs` (for example, `nf-core-sarek/3.3.2/configs`)
+- Pipeline-specific singularity images are automatically downloaded into a subdirectory of the pipeline version called `singularity-images` (for example, `nf-core-sarek/3.3.2/singularity-images`). Image files should be stored in the **/research/lab_ccri_bicu/public/images directory**, with symlinks to the images in the `singularity-images` directory, or an equivalent directory named `podman-tars` if the images have been converted to podman (for example, `nf-core-sarek/3.12.0/podman-tars` or `nf-core-sarek/3.3.2/singularity-images`)
 - Pipelines **not** downloaded with `nf-core download` should try to **adhere to the same directory structure** as the nf-core pipelines (for example, `my-pipeline/1.0.0/1_0_0/<pipeline code>`)
 
 ## Overview of shared resources on the CeMM cluster
@@ -159,7 +159,7 @@ databases/
 
 Stored in `/research/lab_ccri_bicu/public/resources/`.
 
-Resources may have different structures as they are often not well-defined; however, try to keep the structure to the following general pattern:
+Miscellaneous resources may have different structures as they are often not well-defined; however, try to keep the structure to the following general pattern:
 
 `<resource>/<version or download date (YYYY-MM-DD)>/<subdirectories present in downloaded resource>`
 
